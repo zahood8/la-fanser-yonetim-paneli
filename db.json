@@ -1,0 +1,24 @@
+{
+  "accountingRecords": [
+    {
+      "id": "94a1",
+      "name": "Deneme Yazısı-1",
+      "type": "income",
+      "amount": 150000,
+      "date": "2025-08-18",
+      "description": "Deneme Yazısı-1",
+      "paymentMethod": "Banka Transferi",
+      "status": "paid"
+    },
+    {
+      "id": "07a4",
+      "name": "Deneme Yazısı-2",
+      "type": "expense",
+      "amount": 1001,
+      "date": "2025-08-18",
+      "description": "Deneme Yazısı-2",
+      "paymentMethod": "Banka Transferi",
+      "status": "paid"
+    }
+  ]
+}
